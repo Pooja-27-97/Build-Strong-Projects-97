@@ -58,6 +58,13 @@ Aim to build strong and worth projects.
 7. Promises
 8. API and Axios
 
+## Node-JS
+1. Node RELP
+2. Process
+3. require & export
+4. npm
+5. import
+
 
 # React
 ## Learning React and building projects
