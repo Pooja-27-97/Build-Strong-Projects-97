@@ -66,6 +66,14 @@ Aim to build strong and worth projects.
 5. import
 
 
+## Express
+1. ports
+2. app.use
+3. routing
+4. nodemon
+5. params and query
+
+
 # React
 ## Learning React and building projects
 
