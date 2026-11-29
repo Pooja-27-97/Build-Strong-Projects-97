@@ -6,17 +6,23 @@ app.get('/', (req, res) => {
   res.send('Naruto Shipudden');
 });
 
-app.get('/naruto', (req, res) => {
-  res.send('Hello, Naruto');
+// app.get("/:username", (req, res) => {
+//     let {username} = req.params;
+//     res.send(`Hello, ${username}!`);
+// });
+
+app.get("/search", (req, res) => {
+    let {q} = req.query;
+    res.send(`Search query: ${q}`);
 });
 
-app.get('/sasuke', (req, res) => {
-  res.send('Hello, Sasuke');
-});
+// app.get('/naruto', (req, res) => {
+//   res.send('Hello, Naruto');
+// });
 
-// app.get('*', (req, res) => {
-//     res.send("Not found!");
-// })
+// app.get('/sasuke', (req, res) => {
+//   res.send('Hello, Sasuke');
+// });
 
 // app.use((req, res) => {
 //     console.log("request recivied");
