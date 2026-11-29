@@ -6,6 +6,11 @@
 // console.log(val.sum(5, 2));
 
 
-let fruits = require("./Fruits");
+// let fruits = require("./Fruits");
 
-for(let fruit of fruits) console.log(fruit.color);
+// for(let fruit of fruits) console.log(fruit.color);
+
+
+import {sum, prod} from "./math.js"
+
+console.log(sum(2, 5));
