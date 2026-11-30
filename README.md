@@ -74,6 +74,15 @@ Aim to build strong and worth projects.
 5. params and query
 
 
+## EJS
+1. Templating
+2. set
+3. Interpolation
+4. tags
+5. serving static files
+6. include
+
+
 # React
 ## Learning React and building projects
 
