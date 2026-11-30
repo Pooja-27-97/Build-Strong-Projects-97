@@ -1,0 +1,14 @@
+<%- include("includes/head.ejs") %>
+
+<body>
+    <h2>This page belongs to @<%= username%></h2>
+    <button>Follow</button>
+    <button>Message</button>
+
+    <h3>Account that follows you</h3>
+    <ul>
+        <% for(let follower of followers) { %>
+            <li><%= follower %></li>
+        <% } %>
+    </ul>
+</body>
