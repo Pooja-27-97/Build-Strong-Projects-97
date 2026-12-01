@@ -1,0 +1,17 @@
+h1 {
+    color: red;
+    text-align: center;
+}
+
+.post {
+    background-color: bisque;
+}
+
+.post h2 {
+    color: green;
+}
+
+.post h3 {
+    color: blueviolet;
+}
+

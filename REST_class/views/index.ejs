@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All posts</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1>View all posts</h1>
+    <% for(let post of posts) { %>
+        <div class="post">
+            <h2><i>@<%= post.username %></i></h2>
+            <h3><%= post.content %></h3>
+        </div>
+    <% } %>
+    <br><br><br>
+    <a href="http://localhost:8080/posts/new">Create new post</a>
+</body>
+</html>
