@@ -12,6 +12,12 @@
         <div class="post">
             <h2><i>@<%= post.username %></i></h2>
             <h3><%= post.content %></h3>
+            <a href="http://localhost:8080/posts/<%= post.id %>">See in detail</a>
+            <a href="http://localhost:8080/posts/<%= post.id %>/edit">Edit post</a>
+            <br><br>
+            <form method="post" action="http://localhost:8080/posts/<%= post.id %>?_method=DELETE">
+                <button>Delete Post</button>
+            </form>
         </div>
     <% } %>
     <br><br><br>
