@@ -83,6 +83,14 @@ Aim to build strong and worth projects.
 6. include
 
 
+## JS-OOPS
+1. object prototype
+2. factory function
+3. new operator
+4. constructors
+5. classes
+6. inheritance
+
 # React
 ## Learning React and building projects
 
